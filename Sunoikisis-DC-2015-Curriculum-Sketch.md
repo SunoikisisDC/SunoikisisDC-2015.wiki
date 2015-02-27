@@ -27,5 +27,4 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [SNAP:DRGN](http://snapdrgn.net/)
 
 ### Reading list
-
-TBA
+See [SunoikisisDC 2015 - Course Syllabus](https://docs.google.com/document/d/1cPfOKTnGc5Mhu7UyA3LEdh5i990vpV0Fg1X23JS9vqc/edit#heading=h.rb88sqw7qo6h)
