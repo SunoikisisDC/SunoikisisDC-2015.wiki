@@ -1,0 +1,31 @@
+# A sketch for the curriculum
+Three sets of competences in working with digital materials:
+  * **Analyse** existing resources
+  * **Enrich** existing resources
+  * **Produce** new resources
+
+The Sunoikisis DC 2015 course will use material connected with Athens of Pericles and three digital approaches:
+  * Persons and places
+  * Texts and objects
+  * Treebanking
+
+Source passages, in original and in translation, will be treated as [fragmentary texts](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/).
+
+## What we need
+  * Which textual passages are representative for Periclean Athens?
+  * Which objects are representative?
+  * Which sentences are representative?
+  * How should a reading list look like?
+
+## Resources (some)
+  * [Arethusa](http://www.perseids.org/tools/arethusa/app/#/)
+  * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
+  * [Digital Hill](https://github.com/OpenGreekAndLatin/Digital-Hill)
+  * [The Hellespont Project](http://hellespont.dainst.org/startpage/)
+  * [LOFTS](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/)
+  * [Perseids](http://www.perseids.org/)
+  * [SNAP:DRGN](http://snapdrgn.net/)
+
+### Reading list
+
+TBA
