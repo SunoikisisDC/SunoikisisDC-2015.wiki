@@ -17,7 +17,7 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * Which sentences are representative?
   * How should a reading list look like?
 
-## Resources (some)
+## Resources
   * [Arethusa](http://www.perseids.org/tools/arethusa/app/#/)
   * [Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0] (https://github.com/PerseusDL/treebank_data/tree/master/AGDT2/guidelines)
   * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
