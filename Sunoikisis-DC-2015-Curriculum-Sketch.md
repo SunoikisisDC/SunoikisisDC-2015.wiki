@@ -1,4 +1,4 @@
-# A sketch for the curriculum
+# Sunoikisis DC 2015 course - overview
 Three sets of competences in working with digital materials:
   * **Analyse** existing resources
   * **Enrich** existing resources
@@ -26,6 +26,9 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [LOFTS](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/)
   * [Perseids](http://www.perseids.org/)
   * [SNAP:DRGN](http://snapdrgn.net/)
+
+## Syllabus
+See [SunoikisisDC 2015 - Course Syllabus](https://docs.google.com/document/d/1cPfOKTnGc5Mhu7UyA3LEdh5i990vpV0Fg1X23JS9vqc/edit#heading=h.rb88sqw7qo6h)
 
 ### Reading list
 See [SunoikisisDC 2015 - Course Syllabus](https://docs.google.com/document/d/1cPfOKTnGc5Mhu7UyA3LEdh5i990vpV0Fg1X23JS9vqc/edit#heading=h.rb88sqw7qo6h)
