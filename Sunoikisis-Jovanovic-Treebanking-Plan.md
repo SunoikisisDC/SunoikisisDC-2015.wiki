@@ -40,4 +40,4 @@ Annotated XML file to be imported: see link TBA.
 1. Paste a passage, annotate, submit
 1. Import a passage via CTS, annotate, submit
 1. Read Introduction to treebanking
-1. Import the Pentekontaetia set into Arethusa, study three simple sentences
+1. Import the Pentekontaetia set into Arethusa, study three simple sentences, comment (use the Arethusa commenting feature!)
