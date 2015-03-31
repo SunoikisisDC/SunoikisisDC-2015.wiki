@@ -27,7 +27,7 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [TimeMapper] (http://timemapper.okfnlabs.org)
 
 ## Resources
-* [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
+  * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
   * [Digital Hill](https://github.com/OpenGreekAndLatin/Digital-Hill)
   * [The Hellespont Project](http://hellespont.dainst.org/startpage/)
   * [LOFTS](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/)
