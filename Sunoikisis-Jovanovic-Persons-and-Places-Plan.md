@@ -19,6 +19,7 @@ TBA
 * [SNAP:DRGN](http://snapdrgn.net/)
 * [Trismegistos](http://www.trismegistos.org/)
 
+* [From Google Spreadsheets to Perseids](http://sites.tufts.edu/perseids/instructions/uploading-googlespreadsheet-data-as-annotations/)
 
 # Tasks
 
