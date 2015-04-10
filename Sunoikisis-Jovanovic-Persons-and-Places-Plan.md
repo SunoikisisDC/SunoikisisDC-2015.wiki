@@ -11,7 +11,16 @@ TBA
 
 # Resources
 
-* Pleiades
-* Pelagios / Recogito
+* [Hestia](http://hestia.open.ac.uk/)
+* [GAPVIS](http://nrabinowitz.github.io/gapvis/#)
+* [Lexicon of Greek Personal Names](http://www.lgpn.ox.ac.uk/)
+* [Pleiades](http://pleiades.stoa.org/)
+* [Pelagios / Recogito](http://pelagios.org/recogito/?collection=greek+tradition)
 * [SNAP:DRGN](http://snapdrgn.net/)
-* Lexicon of Greek Personal Names: [LGPN](http://www.lgpn.ox.ac.uk/)
+* [Trismegistos](http://www.trismegistos.org/)
+
+
+# Tasks
+
+* Present a resource from the list above
+* Select and annotate an entry from Hill, in original or in translation; then do the same for the other manifestation of the text (i. e. if you annotated the original, do so in translation too)
