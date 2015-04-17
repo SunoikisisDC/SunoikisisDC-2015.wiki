@@ -25,6 +25,7 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [SNAP:DRGN](http://snapdrgn.net/)
   * [Pelagios - Recogito] (http://pelagios.org/recogito/?collection=greek+tradition)
   * [TimeMapper] (http://timemapper.okfnlabs.org)
+  * [hypothes.is annotations] (https://github.com/PerseusDL/perseids_docs/wiki/hypothes.is-annotations)
 
 ## Resources
   * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
