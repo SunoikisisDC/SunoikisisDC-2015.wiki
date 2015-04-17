@@ -23,6 +23,8 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0] (https://github.com/PerseusDL/treebank_data/tree/master/AGDT2/guidelines)
   * [Fragmentary Texts Editor] (http://perseids.org/sites/berti_demo/index.html)
   * [SNAP:DRGN](http://snapdrgn.net/)
+  * [Lexicon of Greek Personal Names] (http://clas-lgpn2.classics.ox.ac.uk)
+  * [Perseus Catalog] (http://catalog.perseus.org)
   * [Pelagios - Recogito] (http://pelagios.org/recogito/?collection=greek+tradition)
   * [TimeMapper] (http://timemapper.okfnlabs.org)
   * [hypothes.is annotations] (https://github.com/PerseusDL/perseids_docs/wiki/hypothes.is-annotations)
