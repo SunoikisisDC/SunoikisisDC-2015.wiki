@@ -15,4 +15,4 @@
 
 * Specific goals for treebank annotation
 * Questions about treebank annotation
-* Portuguese translation of Treebank Guidelines (2.x)- draft
+* [Treebank guidelines 2.x translated to Portuguese-draft- google-drive document](https://drive.google.com/file/d/0BzWgyyc96J7LZDVkZ0RPMHgwOU0/view?usp=sharing)
