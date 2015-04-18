@@ -1,4 +1,4 @@
-### Universidade Estadual Paulista   (FCL/Araraquara, São Paulo, Brasil)
+### FCL/Araraquara, São Paulo, Brasil
 
 ***
 
