@@ -4,7 +4,7 @@ Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 University of Tbilisi Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Tbilisi-Plan)
 
-[SunoikisisDC 2015 ULEI Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-ULEI-Plan)
+* [SunoikisisDC 2015 ULEI Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-ULEI-Plan)
 
 * [SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
 
