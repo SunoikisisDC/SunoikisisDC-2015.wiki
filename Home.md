@@ -2,8 +2,12 @@ Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Course-Overview)
 
-* [SunoikisisDC 2015 Jovanovic Persons and Places Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Jovanovic-Persons-and-Places-Plan)
+* [SunoikisisDC 2015 University of Tbilisi Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Tbilisi-Plan)
 
-* [SunoikisisDC 2015 Jovanovic Treebanking Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Jovanovic-Treebanking-Plan)
+[SunoikisisDC 2015 ULEI Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-ULEI-Plan)
 
 * [SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
+
+* [SunoikisisDC 2015 University of Zagreb Persons and Places Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Zagreb-Persons-and-Places-Plan)
+
+* [SunoikisisDC 2015 University of Zagreb Treebanking Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Zagreb-Treebanking-Plan)
