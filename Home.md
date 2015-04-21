@@ -1,5 +1,6 @@
 Welcome to the SunoikisisDC-2015 wiki!
 
-[[Sunoikisis DC 2015 Course Overview|Sunoikisis-DC-2015-Course-Overview]] for the 2015 course
-
-[[Jovanović, Treebanking Plan|Sunoikisis-Jovanovic-Treebanking-Plan]] for the 2015 course, Zagreb branch
+[SunoikisisDC 2015 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Course-Overview)
+[SunoikisisDC 2015 Jovanovic Persons and Places Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Jovanovic-Persons-and-Places-Plan)
+[SunoikisisDC 2015 Jovanovic Treebanking Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Jovanovic-Treebanking-Plan)
+[SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
