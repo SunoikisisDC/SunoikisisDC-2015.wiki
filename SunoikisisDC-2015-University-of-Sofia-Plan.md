@@ -1,1 +1,1 @@
-University of Sofia
+University of Sofia, Bulgaria
