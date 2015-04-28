@@ -1,4 +1,4 @@
-[SunoikisisDC 2015 UNESP Plan](
+[Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
 
 **What is being annotated**:
 
@@ -14,3 +14,5 @@ The students made two lists from that corpus - one containing all the names (per
 **Comment/question**
 
 When using Perseids, if we want to annotate a resource that describes an event associated to a name on target (for example: Micale on target and D. Siculus on resource), which of the available options should we choose? "link" or "commentary"? 
+
+[Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
