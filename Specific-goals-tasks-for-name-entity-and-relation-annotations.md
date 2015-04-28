@@ -1,0 +1,14 @@
+**What is being annotated**:
+
+Since two undergraduate classes are working on alignment translation of Pentekontaetia on Thursdays and treebanking on Tuesday, the graduate class attending Sunoikisis DC "targeted" this corpus as the annotation target.
+
+The students made two lists from that corpus - one containing all the names (persons and places) and the other containing all IDs permalinks (sources/resources: Virtual International authority file (VIAF) e Lexicon of Greek Personal Names) 
+
+**Where**:
+
+1)  Perseids Platform : so far: 1.89-1.95 (Michel); 1.96-1.110, 1.96 - 1.100 e 1.111 (Alexandre).
+2)  Hypothes.is: planning to use it for annotating other categories which have to be defined.
+
+**Comment/question**
+
+When using Perseids, if we want to annotate a resource that describes an event associated to a name on target (for example: Micale on target and D. Siculus on resource), which of the available options should we choose? "link" or "commentary"? 
