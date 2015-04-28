@@ -5,7 +5,7 @@
 
 * [[Specific goals/tasks for name entity and relation annotations]]
 
-* Questions about name entity annotations
+* [[Questions about name entity annotations]]
 ***
 
 * Specific goals/tasks for translation alignment annotations
