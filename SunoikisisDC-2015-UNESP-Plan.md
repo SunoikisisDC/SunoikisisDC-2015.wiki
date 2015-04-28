@@ -3,7 +3,8 @@
 ***
 
 
-* Specific goals/tasks for name entity and relation annotations
+* [[Specific goals/tasks for name entity and relation annotations]]
+
 * Questions about name entity annotations
 ***
 
