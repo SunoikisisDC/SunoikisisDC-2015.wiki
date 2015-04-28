@@ -1,1 +1,6 @@
 Common Sessions
+
+# [1st SunoikisisDC Common Session - Introduction to the course (Monica Berti)](https://www.youtube.com/watch?v=cGV_f-YOkZA)
+# [2nd SunoikisisDC Common Session - Ancient Named Entities in the Digital Age (Monica Berti)](https://www.youtube.com/watch?v=qqxuui5ZELs)
+# [3rd SunoikisisDC Common Session - The Big Families (Kenny Morrell)](https://www.youtube.com/watch?v=3dFrctKPJuc)
+# [4th SunoikisisDC Common Session - Colonies and politica (Levan Gordeziani and Irine Darchia)](https://www.youtube.com/watch?v=WYhdA0Pcw84)
