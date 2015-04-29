@@ -1,7 +1,7 @@
 University of Lyon 2
 
 I. Session 1 : Visualization of chronological data : 
-Creating 2 timelines : 
++ Creating 2 timelines : 
 
 a. "Thucydides in his time" : 
 - Placing Thucydides in his century, among historians, playwrighters, politicians of his time. 
