@@ -3,6 +3,7 @@ University of Lyon 2
 I. Session 1 : Visualization of chronological data : 
 + Creating 2 timelines : 
 1. "Thucydides in his time" : placing Thucydides in his century, among historians, playwrighters, politicians of his time. Problems with visualizing the periods of time that overlap with each other.
+
 2. "Life of Thucydides" : 
 - Selecting the sections of _The History of the_Peloponnesian War_ _in which Thucydides talks about himself in 1st person or indirect speech. 
 - Inventory
