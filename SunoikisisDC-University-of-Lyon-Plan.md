@@ -1,9 +1,9 @@
 University of Lyon 2
 
 I. Session 1 : Visualization of chronological data : 
- Creating 2 timelines : 
-1) "Thucydides in his time" : placing Thucydides in his century, among historians, playwrighters, politicians of his time. Problems with visualizing the periods of time that overlap with each other.
-2) "Life of Thucydides" : 
++ Creating 2 timelines : 
+1. "Thucydides in his time" : placing Thucydides in his century, among historians, playwrighters, politicians of his time. Problems with visualizing the periods of time that overlap with each other.
+2. "Life of Thucydides" : 
 - Selecting the sections of _The History of the_Peloponnesian War_ _in which Thucydides talks about himself in 1st person or indirect speech. 
 - Inventory
 - Commentary
@@ -14,7 +14,7 @@ II. Session 2 : Text Alignment
 - Practicing with the translation of the first text : Birth of Thucydides (I, 1), from Greek to French. 
 
 III. Session 3 : Creating a website using Wordpress
-Experiments with Wordpress, relevant or not for the resources we want to provide ?
++ Experiments with Wordpress, relevant or not for the resources we want to provide ?
 
 IV. Session 4 : Preparing the workshop in May : focusing on Thasos walls
 - Listing the different data that we need to study Thasos walls.
