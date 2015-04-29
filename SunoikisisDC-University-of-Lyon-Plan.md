@@ -8,7 +8,7 @@ a. "Thucydides in his time" :
 - Problems with visualizing the periods of time that overlap with each other.
 
 b. "Life of Thucydides" : 
-- Selecting the sections of _The History of the_Peloponnesian War_ _in which Thucydides talks about himself in 1st person or indirect speech. 
+- Selecting the sections of _The History of the Peloponnesian War_in which Thucydides talks about himself in 1st person or indirect speech. 
 - Inventory
 - Commentary
 - Visualisation of these data with a timeline using Timemapper. Links to the texts in Perseus. Adding media.[Life of Thucydides' timeline](http://timemapper.okfnlabs.org/anon/dz5wp1-biographie-thucydide#3)
