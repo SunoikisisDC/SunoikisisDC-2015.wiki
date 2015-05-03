@@ -8,7 +8,7 @@ The students made two lists from that corpus - one containing all the names (per
 
 **Where**:
 
-* 1 Perseids Platform : so far: 1.89-1.95 (Michel); 1.96-1.110, 1.96 - 1.100 e 1.111 (Alexandre), 1.112 - 1.118 (Kelli).
+* 1 Perseids Platform : so far: 1.89-1.95 (Michel); 1.96-1.110, 1.96 - 1.100 e 1.111 (Alexandre), 1.112 - 1.118 (Kelli), 1.101-110 (Paula)
 * 2 Hypothes.is: planning to use it for annotating other categories which have to be defined.
 
 **Comment/question**
