@@ -4,6 +4,8 @@ Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 Live Broadcast of Common Sessions](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Live-Broadcast-of-Common-Sessions)
 
+* [SunoikisisDC 2015 Deutsches Archäologisches Institut Berlin](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Deutsches-Archäologisches-Institut-Berlin)
+
 * [SunoikisisDC University of Lyon Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-University-of-Lyon-Plan)
 
 * [SunoikisisDC 2015 University of Sofia Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Sofia-Plan)
