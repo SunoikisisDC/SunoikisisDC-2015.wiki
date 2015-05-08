@@ -1,4 +1,6 @@
-[Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
+[Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan) 
+
+or [Go to Questions](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/Questions-about-name-entity-annotations)
 
 **What is being annotated**:
 
@@ -28,3 +30,5 @@ When using Perseids, if we want to annotate a resource that describes an event a
 
 
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
+
+or [Go to Questions](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/Questions-about-name-entity-annotations)
