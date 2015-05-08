@@ -4,7 +4,7 @@
 
 Since two undergraduate classes are working on alignment translation of Pentekontaetia on Thursdays and treebanking on Tuesday, the class attending Sunoikisis DC "targeted" this corpus as the annotation target.
 
-The students made two lists from that corpus - one containing all the names (persons and places) and the other containing all IDs permalinks (sources/resources: Virtual International authority file (VIAF) e Lexicon of Greek Personal Names) 
+The students made two lists from that corpus - [one containing all the names (persons and places)](https://docs.google.com/document/d/1yr_P5OTDBrQEqdJH2OnZoyrM2DcbIP-Z-MxU5oxn58Y/edit?usp=sharing) and [the other containing all IDs permalinks](https://docs.google.com/document/d/1H_xVf0tMGrU9rVmMMwCm1SwTEXiptSOoA7KhsPuwd0o/edit?usp=sharing) (sources/resources: Virtual International authority file (VIAF) e Lexicon of Greek Personal Names) 
 
 **Where**:
 
