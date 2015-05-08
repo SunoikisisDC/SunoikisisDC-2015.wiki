@@ -16,3 +16,14 @@ The students made two lists from that corpus - [one containing all the names (pe
 When using Perseids, if we want to annotate a resource that describes an event associated to a name on target (for example: Micale on target and D. Siculus on resource), which of the available options should we choose? "link" or "commentary"? 
 
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
+
+**Sunoikisis class meetings**
+
+1. Since during common session all of our participants can't be at the same place, a WhatsApp group was created in order allow us to have a fast communication/interaction when necessary
+2. [A moodle area] (https://capra.fclar.unesp.br/moodle/course/view.php?id=97) was created to complement the subjects presented during common session and discussed during a local and face-to-face sessions
+3. Face-to-face session on-campus on Fridays, from 10:00 to 12 AM (BRT)
+
+**Regular undergraduate classes**
+
+1. Tuesdays, from 10:00 to 12:00  and from 21:00 to 23:00  (Greek with treebanking)
+2. Thursdays, from 8:00 to 10:00  and from 19:00 to 21:00  (Greek with translation alignments)
