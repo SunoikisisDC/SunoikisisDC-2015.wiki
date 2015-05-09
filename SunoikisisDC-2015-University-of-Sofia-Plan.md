@@ -3,8 +3,10 @@ University of Sofia, Bulgaria
 
 ### 1. Main Goals of the Course
 
-This course is intended for 2nd-year Archaeology students with elementary knowledge of Ancient Greek, as well as for MA students in Classics with basic competences in EpiDoc XML. 
+This course is intended for 2nd-year Archaeology students with elementary knowledge of Ancient Greek, as well as for MA students in Classics with basic competences in EpiDoc XML.
+ 
 Its goal is to analyse existing materials and publications, both on-line and in printed form, and to create  new digital materials concerning the links between Thucydides' Athens and ancient Thrace.
+
 Course activities are intended to build skills for using and creating digital material while researching topics in the ancient history of the Balkans. They are also meant to produce results not only useful for future learning and research but also interesting as a reflection of the lesser-known Bulgarian scholarly tradition in the subject.
 
   ### 2.Course activities  
@@ -16,12 +18,19 @@ Course activities are intended to build skills for using and creating digital ma
   ### 3. Resources
 
 [Encyclopaedia of Ancient Thrace and the Thracians](http://www.thracians.net/)
+
 [Institute of Art studies at BAS](http://thracian-art.artstudies.bg/)
+
 [Perseus](http://perseus.tufts.edu)
+
 [Pleiades](http://pleiades.stoa.org/places)
+
 [Searchable Greek Inscriptions](http://epigraphy.packhum.org/)
+
 Тачева, М., _Царете на Древна Тракия_ (in Bulgarian; Tacheva, M., _The Kings of Ancient Thrace_), Sofia, 2006
+
 _Извори за история на Тракия и траките_ (in Bulgarian; Sources for the History of Thrace and the Thracians), edd. Fol., A., et all., Sofia, 1981
+
 Slavova, M., Inscriptions on Edonian Coins, _Kadmos_ 47/1-2(2009)
       
          
