@@ -19,3 +19,5 @@ Welcome to the SunoikisisDC-2015 wiki!
 * [SunoikisisDC 2015 University of Zagreb Persons and Places Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Zagreb-Persons-and-Places-Plan)
 
 * [SunoikisisDC 2015 University of Zagreb Treebanking Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-University-of-Zagreb-Treebanking-Plan)
+
+* [SunoikisisDC 2015 "Visible Words Digital Contextual Epigraphy" Thasos, May 11 19, 2015](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-%22Visible-Words---Digital-Contextual-Epigraphy%22---Thasos,-May-11-19,-2015)
