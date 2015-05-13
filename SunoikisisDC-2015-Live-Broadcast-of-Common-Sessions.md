@@ -5,3 +5,4 @@ Common Sessions
 * [3rd SunoikisisDC Common Session - The Big Families (Kenny Morrell)](https://www.youtube.com/watch?v=3dFrctKPJuc)
 * [4th SunoikisisDC Common Session - Colonies and politics (Levan Gordeziani and Irine Darchia)](https://www.youtube.com/watch?v=WYhdA0Pcw84)
 * [5th SunoikisisDC Common Session - Who are the Actors? Study in the Language of Thuc. 1.89-118 (Francesco Mambrini)] (https://www.youtube.com/watch?t=1157&v=e02aEkfWye8)
+* [6th SunoikisisDC Common Session - Thucydides and the revolt of Thasos (Michèle Brunet and Marie-Claire Beaulieu)](https://plus.google.com/communities/115247861572917429798)
