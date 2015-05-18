@@ -1,4 +1,4 @@
-University of Lyon 2
+[University of Lyon 2](http://www.hisoma.mom.fr/formations/programme-sunoikisis-dc)
 
 I. Session 1 : Visualization of chronological data : 
 + Creating 2 timelines : 
