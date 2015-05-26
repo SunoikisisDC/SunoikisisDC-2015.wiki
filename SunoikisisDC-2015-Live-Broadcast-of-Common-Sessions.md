@@ -7,3 +7,4 @@ Common Sessions
 * [5th SunoikisisDC Common Session - Who are the Actors? Study in the Language of Thuc. 1.89-118 (Francesco Mambrini)] (https://www.youtube.com/watch?t=1157&v=e02aEkfWye8)
 * [6th SunoikisisDC Common Session - Thucydides and the revolt of Thasos (Michèle Brunet and Marie-Claire Beaulieu)](https://plus.google.com/communities/115247861572917429798)
 * [7th SunoikisisDC Common Session - Thasos and its walls (Michèle Brunet, Nicolas Genis, Adeline Levivier, Elise Pampanay)](https://www.youtube.com/watch?v=o_GC-iTdQDI)
+* [8th SunoikisisDC Common Session - The Revolt of Samos in the Ancient Sources (Monica Berti)](https://www.youtube.com/watch?v=jJQmnfYvemc)
