@@ -8,3 +8,4 @@ Common Sessions
 * [6th SunoikisisDC Common Session - Thucydides and the revolt of Thasos (Michèle Brunet and Marie-Claire Beaulieu)](https://plus.google.com/communities/115247861572917429798)
 * [7th SunoikisisDC Common Session - Thasos and its walls (Michèle Brunet, Nicolas Genis, Adeline Levivier, Elise Pampanay)](https://www.youtube.com/watch?v=o_GC-iTdQDI)
 * [8th SunoikisisDC Common Session - The Revolt of Samos in the Ancient Sources (Monica Berti)](https://www.youtube.com/watch?v=jJQmnfYvemc)
+* [9th SunoikisisDC Common Session - Thucydides and Thrace: linking texts, objects, and places (Dimitar Illiev and Mirena Slavova)](https://www.youtube.com/watch?v=UEBeqRhzZIo)
