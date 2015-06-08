@@ -4,6 +4,8 @@ Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 Live Broadcast of Common Sessions](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Live-Broadcast-of-Common-Sessions)
 
+* [SunoikisisDC 2015 Common Sessions Slides](https://github.com/SunoikisisDC/SunoikisisDC-2015/tree/master/SunoikisisDC2015-CommonSessions_Slides)
+
 ===
 * [SunoikisisDC 2015 Deutsches Archäologisches Institut Berlin](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Deutsches-Archäologisches-Institut-Berlin)
 
