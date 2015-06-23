@@ -11,3 +11,4 @@ Common Sessions
 * [9th SunoikisisDC Common Session - Thucydides and Thrace: linking texts, objects, and places (Dimitar Illiev and Mirena Slavova)](https://www.youtube.com/watch?v=UEBeqRhzZIo)
 * [10th SunoikisisDC Common Session - Keywords of war? Follow the text of Thucydides (Anise D'Orange Ferreira)](https://www.youtube.com/watch?v=J-VAO8uwRkg)
 * [11th SunoikisisDC Common Session - An introduction to treebanking (Neven Jovanović)](https://www.youtube.com/watch?v=e0ZzS0ghOOI)
+* [12th SunoikisisDC Common Session - Comparing trees: an introduction to treebanking evaluation (Giuseppe G.A. Celano)](https://www.youtube.com/watch?v=rbzFFb1ufac)
