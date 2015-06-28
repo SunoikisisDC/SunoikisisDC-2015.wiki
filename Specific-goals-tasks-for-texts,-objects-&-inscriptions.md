@@ -2,3 +2,8 @@
 
 **Specific goals/tasks for texts, objects & inscriptions**
 * Reading the passages related to Thucydides, Thasos and The Revolt of Samos
+* Following Hill's events  and annotating them on Pentekontaetia with Hypothes.is
+* Portuguese translation of Thucydides Biography made by the French team.
+
+
+
