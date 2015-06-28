@@ -25,10 +25,10 @@ When using Perseids, if we want to annotate a resource that describes an event a
 2. [A moodle area] (https://capra.fclar.unesp.br/moodle/course/view.php?id=97) was created to complement the subjects presented during common session and discussed during a local and face-to-face sessions
 3. Face-to-face session on-campus on Fridays, from 10:00 to 12 AM (BRT)
 
-    ***Regular undergraduate classes***
+    ***Regular undergraduate classes ***
 
-    1. Tuesdays, from 10:00 to 12:00  and from 21:00 to 23:00  (Greek with treebanking)
-    2. Thursdays, from 8:00 to 10:00  and from 19:00 to 21:00  (Greek with translation alignments)
+    1. Tuesdays, from 10:00 to 12:00  and from 21:00 to 23:00  (Greek with treebanking - 7 students)
+    2. Thursdays, from 8:00 to 10:00  and from 19:00 to 21:00  (Greek with translation alignments - 5 students attending on Tuesdays)
 
 
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
