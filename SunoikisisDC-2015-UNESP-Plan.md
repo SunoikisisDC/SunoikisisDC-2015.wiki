@@ -7,12 +7,11 @@
 
 * [[Questions about name entity annotations]]
 ***
-* [[Specific goals/tasks for texts, objects & inscriptions]]
+* [[Specific goals tasks for texts, objects & inscriptions (and question)]]
 
-* [[Questions about text sources and inscriptions]]
+
 ***
-* Specific goals/tasks for translation alignment annotations
-* Questions about translation alignment
+* [[Specific goals/tasks for translation alignment annotations]]
 * Conventions/guidelines (so far) for the alignment Greek-Portuguese
 ***
 
