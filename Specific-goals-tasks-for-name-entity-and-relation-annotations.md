@@ -6,14 +6,16 @@ or [Go to Questions](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/Ques
 
 Since two undergraduate classes are working on alignment translation of Pentekontaetia on Thursdays and treebanking on Tuesday, the class attending Sunoikisis DC "targeted" this corpus as the annotation target.
 
-The students made two lists from that corpus - [one containing all the names (persons and places)](https://docs.google.com/document/d/1yr_P5OTDBrQEqdJH2OnZoyrM2DcbIP-Z-MxU5oxn58Y/edit?usp=sharing) and [the other containing all IDs permalinks](https://docs.google.com/document/d/1H_xVf0tMGrU9rVmMMwCm1SwTEXiptSOoA7KhsPuwd0o/edit?usp=sharing) (sources/resources: Virtual International authority file (VIAF) e Lexicon of Greek Personal Names) 
+The students made two lists from that corpus - [one containing all the names (persons and places)](https://docs.google.com/document/d/1yr_P5OTDBrQEqdJH2OnZoyrM2DcbIP-Z-MxU5oxn58Y/edit?usp=sharing) and [the other containing all IDs permalinks](https://docs.google.com/document/d/1H_xVf0tMGrU9rVmMMwCm1SwTEXiptSOoA7KhsPuwd0o/edit?usp=sharing) (sources/resources: [VIAF: The Virtual International Authority File](https://viaf.org/),  [The Lexicon of Greek Personal Names (LGPN)](http://www.lgpn.ox.ac.uk/) and [Pleiades](http://pleiades.stoa.org/) ) 
 
 **Where**:
 
 * 1 Perseids Platform : so far: 1.89-1.95 (Michel); 1.96-1.110, 1.96 - 1.100 e 1.111 (Alexandre), 1.112 - 1.118 (Kelli), 1.101-110 (Paula)
-* 2 Hypothes.is: planning to use it for annotating other categories which have to be defined. Corpus: Pentekontaetia - for event annotation. Tags for this task were created: **_sunesp15_**, to indicate the group; **_event_** , to indicate the nature; reusing  **_attestation_** . Also: Portuguese person name translation on Smith's A Dictionary of Greek and Roman biography and mythology' - Portuguese place names translation on Thucydides' Pentekontaetia. This tag was created: _**por-transl**_.
+* 2 Hypothes.is: **in progress** > annotating other categories of events based on Hill's sources. Corpus: Pentekontaetia - for event annotation. Tags for this task were created: **_sunesp15_**, to indicate the group; **_event_** , to indicate the nature; reusing  **_attestation_** . 
 
-**Comment/question**
+Also: Portuguese person name translation on Smith's A Dictionary of Greek and Roman biography and mythology' - Portuguese place names translation on Thucydides' Pentekontaetia. This tag was created: _**por-transl**_. We changed that just to a unique name tag "por".
+
+**Comment/question** (addressed to participants)
 
 When using Perseids, if we want to annotate a resource that describes an event associated to a name on target (for example: Micale on target and D. Siculus on resource), which of the available options should we choose? "link" or "commentary"? 
 
