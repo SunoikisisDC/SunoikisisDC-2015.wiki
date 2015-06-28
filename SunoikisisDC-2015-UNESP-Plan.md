@@ -17,6 +17,6 @@
 
 ***
 
-* Specific goals/tasks for treebank annotation
+* [[Specific goals/tasks for treebank annotation]]
 * Questions about treebank annotation
 * [Treebank guidelines 2.x translated to Portuguese-draft- google-drive document]
