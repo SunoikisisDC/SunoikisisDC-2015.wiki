@@ -1,1 +1,4 @@
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan) 
+
+**Specific goals/tasks for texts, objects & inscriptions**
+* Reading the passages related to Thucydides, Thasos and The Revolt of Samos
