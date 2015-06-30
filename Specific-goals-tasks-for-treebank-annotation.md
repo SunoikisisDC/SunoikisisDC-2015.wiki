@@ -6,4 +6,6 @@
 
 **Question**
 * How to declare some options- those the 2.0 guidelines require to do so?
+* Doubts on ATVv judgments
+* Could we apply Giuseppe's script to compare automatically our annotation?
 
