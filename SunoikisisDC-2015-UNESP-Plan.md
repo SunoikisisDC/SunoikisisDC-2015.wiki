@@ -18,5 +18,5 @@
 ***
 
 * [[Specific goals/tasks for treebank annotation]]
-* Questions about treebank annotation
+* [Questions about treebank annotation](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/Specific-goals-tasks-for-treebank-annotation/_edit#question)
 * [Treebank guidelines 2.x translated to Portuguese-draft- google-drive document]
