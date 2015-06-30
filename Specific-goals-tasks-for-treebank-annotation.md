@@ -1,1 +1,9 @@
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan) 
+
+* Undergraduate students - 1.89ff AGDT 1.0 annotation
+* Graduate students - Pentekontaetia shortest sentences with AGDT 2.0 annotation.
+* Discussion of the changes in syntax layer from 1.0 to 2.0
+
+**Question**
+* How to declare some options- those the 2.0 guidelines require to do so?
+
