@@ -5,7 +5,7 @@
 
 * [[Specific goals/tasks for name entity and relation annotations]]
 
-* [[Questions addressed about name entity annotations addressed to all]]
+* [[Questions about name entity annotations]]
 ***
 * [[Specific goals tasks for texts, objects & inscriptions (and question)]]
 
