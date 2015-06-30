@@ -13,7 +13,7 @@
 ***
 * [[Specific goals/tasks for translation alignment annotations]]
 * [Conventions/guidelines](https://docs.google.com/document/d/1sT2NEeBXwLpfO2kfp20fjbq13pR_3fIvMbPkBbmi-N4/edit?usp=sharing) (so far) for the alignment Greek-Portuguese
-* Question: what are the conventions adopted by other languages?
+* Question: what are the conventions adopted by other groups, speakers of other languages?
 
 ***
 
