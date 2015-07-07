@@ -28,7 +28,7 @@ When using Perseids, if we want to annotate a resource that describes an event a
     ***Regular undergraduate classes ***
 
     1. Tuesdays, from 10:00 to 12:00  and from 21:00 to 23:00  (Greek with treebanking - 7 students)
-    2. Thursdays, from 8:00 to 10:00  and from 19:00 to 21:00  (Greek with translation alignments - 5 students attending on Tuesdays)
+    2. Thursdays, from 8:00 to 10:00  and from 19:00 to 21:00  (Greek with translation alignments - same 5 students attending classes on Tuesdays too)
 
 
 [Back to SunoikisisDC 2015 UNESP Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-UNESP-Plan)
