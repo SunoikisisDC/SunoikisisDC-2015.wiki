@@ -7,5 +7,5 @@
 
 **Question** <a name="question"></a>
 * How to declare some options- those the 2.0 guidelines require to do so?
-* Doubts on ATVv judgments
+* Doubts on AtvV judgments
 * Could we apply Giuseppe's script to compare automatically our annotation?
