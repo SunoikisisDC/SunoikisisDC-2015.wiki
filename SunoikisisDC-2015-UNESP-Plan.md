@@ -23,4 +23,4 @@
 
 ***
 **NB**
-An algorithm was developed by Rubens Rodrigues to simply annotate automatically the entries of the Portuguese-Greek Dictionary, distinguishing entry and head, in a XML file.  The tagger runs through a web page, by indicating the first character of the words in a particular the page (text file) that is being annotated. [http://mercurio.fclar.unesp.br/etiquetador/v2/](http://mercurio.fclar.unesp.br/etiquetador/v2/). The .txt files still have some OCR errors to be corrected. 
+* * * An algorithm was developed by Rubens Rodrigues to simply annotate automatically the entries of the Portuguese-Greek Dictionary, distinguishing entry and head, in a XML file.  The tagger runs through a web page, by indicating the first character of the words in a particular the page (text file) that is being annotated, and uploading the desired file. See: [http://mercurio.fclar.unesp.br/etiquetador/v2/](http://mercurio.fclar.unesp.br/etiquetador/v2/). The .txt files still have some OCR errors to be corrected. 
