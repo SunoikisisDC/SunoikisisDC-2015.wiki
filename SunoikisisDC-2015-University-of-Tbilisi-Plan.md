@@ -5,10 +5,11 @@ In the framework of TSU Course SunoikisisDC 2015, the Faculty of Humanities of I
 The project aims to analize some of particular hystoriographical and philological aspects of one of the most important and multidimensional works of ancient literature _The History_ of Thucydides by means of both – traditional and modern interdisciplinary research methods. In the process of research the following methods will be used: the digital methods of analysis of author’s vocabulary and the structure of the text, comparative research, in-depth interview and etc. (Students supervisers: Prof. Rismag Gordeziani, Prof. Levan Gordeziani, Assoc. Prof. Irine Darchia)
 
 The research will be conducted in the following four areas: 
-1) Relevance of _The History_ of Thucydides  for modern international relations (MA student Mariam Gogaladze).
-2) Interpretation of _The History_ of Thucydides  from XX century’s ideological point of view (PhD student Ana Zhorzholiani).
-3) Lexical and statistical analysis of the vocabulary of _The History_ of Thucydides using digital methods (PhD student Tamar Lezhava).
-4) Structural organization of _The History_ of Thucydides (PhD student Tatia Mtvarelidze).
+
+1. Relevance of _The History_ of Thucydides  for modern international relations (MA student Mariam Gogaladze).
+2. Interpretation of _The History_ of Thucydides  from XX century’s ideological point of view (PhD student Ana Zhorzholiani).
+3. Lexical and statistical analysis of the vocabulary of _The History_ of Thucydides using digital methods (PhD student Tamar Lezhava).
+4. Structural organization of _The History_ of Thucydides (PhD student Tatia Mtvarelidze).
 
 The problematics and results of research are relevant not only for Humanities (History and Philology) but also for Social Sciences, especially for Political Studies and International Relations. 
 
