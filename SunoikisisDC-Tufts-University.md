@@ -1,1 +1,1 @@
-([Journey of the Hero (2015)](http://www.perseids.org/sites/joth/#index)
+[Journey of the Hero (2015)](http://www.perseids.org/sites/joth/#index)
