@@ -11,7 +11,7 @@ Course activities are intended to build skills for using and creating digital ma
 
   ### 2.Course activities  
 * Identifying quotes by Thucydides in the digital Encyclopaedia of Ancient Thrace by the Bulgarian academy of Sciences (see Resources). The passages are then read and analysed in Greek using Perseus, together with the translations and commentaries. A small reader will be created in basic XML with the passages in the original Greek as well as their English and Bulgarian translations. The material will be supplemented with passages the printed reader for Thracian history currently used for teaching in all the disciplines at the Historical Faculty of the University of Sofia.
-* Creating a Google map of the (identified) Thracian places mentioned in Thucydides using geospace names and coordinates from Pleiades. 
+* Creating a [Google Map](https://www.google.com/maps/d/u/0/edit?hl=bg&authuser=0&mid=z4UrVDjJlF1U.kVgzoCw1Kavg) of the (identified) Thracian places mentioned in Thucydides using geospace names and coordinates from Pleiades. 
 * Finding 5th-century Thracian objects, artefacts, coins, etc. in the on-line database of the Institute for Art Studies to the Bulgarian Academy of Sciences and eventually linking them to the Thracian places on the map. 
 * Marking up inscriptions in EpiDoc XML concerning the external policy of Athens during the Periclean era and the Peloponnesian wars.      
 
