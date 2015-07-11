@@ -17,4 +17,4 @@ Common Sessions
 ***
 
 * [SunoikisisDC at the CHS Sunoikisis Common Day 2015 (June 10, 2015)](https://www.youtube.com/watch?t=37&v=hITq95mfM08)
-* [SunoikisisDC at the Digital Classicist Seminar Series London 2015 (July 10, 2015)](http://www.digitalclassicist.org/wip/wip2015-06mb.html)
+* [SunoikisisDC at the Digital Classicist Seminar Series London 2015 (July 10, 2015)](http://www.digitalclassicist.org/wip/wip2015-06mb.html) [(live broadcast)](https://www.youtube.com/watch?v=fkJBIwgWaR4) [(live broadcast)](https://www.youtube.com/watch?v=fkJBIwgWaR4)
