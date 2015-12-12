@@ -9,7 +9,7 @@ The Sunoikisis DC 2015 course will use material connected with Athens of Pericle
   * Texts and objects
   * Treebanking
 
-Source passages, in original and in translation, will be treated as [fragmentary texts](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/).
+Source passages, in original and in translation, will be treated as [fragmentary texts](http://www.dh.uni-leipzig.de/wo/lofts/).
 
 ## What we need
   * Which textual passages are representative for Periclean Athens?
@@ -30,10 +30,10 @@ Source passages, in original and in translation, will be treated as [fragmentary
   * [hypothes.is annotations] (https://github.com/PerseusDL/perseids_docs/wiki/hypothes.is-annotations)
 
 ## Resources
-  * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/digital-marmor-parium/)
+  * [Digital Marmor Parium](http://www.dh.uni-leipzig.de/wo/dmp/)
   * [Digital Hill](https://github.com/OpenGreekAndLatin/Digital-Hill)
   * [The Hellespont Project](http://hellespont.dainst.org/startpage/)
-  * [LOFTS](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/the-leipzig-open-fragmentary-texts-series-lofts/)
+  * [LOFTS](http://www.dh.uni-leipzig.de/wo/lofts/)
 
 ## Syllabus
 See [SunoikisisDC 2015 - Course Syllabus](https://docs.google.com/document/d/1cPfOKTnGc5Mhu7UyA3LEdh5i990vpV0Fg1X23JS9vqc/edit#)
