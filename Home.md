@@ -1,4 +1,4 @@
-Welcome to the SunoikisisDC-2015 wiki!
+## Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Course-Overview)
 
@@ -6,7 +6,9 @@ Welcome to the SunoikisisDC-2015 wiki!
 
 * [SunoikisisDC 2015 Common Sessions Slides](https://github.com/SunoikisisDC/SunoikisisDC-2015/tree/master/SunoikisisDC2015-CommonSessions_Slides)
 
-===
+***
+## Programs of Participating Institutions
+
 * [SunoikisisDC 2015 Deutsches Archäologisches Institut Berlin](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-2015-Deutsches-Archäologisches-Institut-Berlin)
 
 * [SunoikisisDC University of Lyon Plan](https://github.com/SunoikisisDC/SunoikisisDC-2015/wiki/SunoikisisDC-University-of-Lyon-Plan)
